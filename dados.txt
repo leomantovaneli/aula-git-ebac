@@ -1,11 +1,11 @@
 Dados do aluno
 
--Primeiro Nome:
--Profissão:
--Cidade:
--O que faz nas horas vaga:
--Feedback sobre o curso Qualidade de Software:
--Feedback sobre a plataforma de estudo da EBAC:
+-Primeiro Nome: Leonardo
+-Profissão: Analista de CX (Customer Experience)
+-Cidade: Santo André/SP
+-O que faz nas horas vagas: Gosto de me praticar esportes, ouvir música e passar um tempo com minha esposa e cachorros
+-Feedback sobre o curso Qualidade de Software: Até o momento estou gostando demais, conteúdos bem didáticos, tarefas práticas para aplicar o conhecimento e grade de aulas bem completa
+-Feedback sobre a plataforma de estudo da EBAC: Estou gostando da plataforma, bem intuitiva e simples de usar, não me arrependo em nada da escolha que fiz.
 
 Obrigado!!!
 
